@@ -1,0 +1,2 @@
+This project is a rule-based chatbot and does not require a dataset.
+Responses are generated using predefined logic.
